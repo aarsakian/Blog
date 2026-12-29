@@ -8,7 +8,7 @@
     "jquery": "^4.0.0",
     "marked-forms": "^6.0.0",
     "popper.js": "^1.16.1",
-    "underscore": "1.13.8",
+    "underscore": "1.13.9",
     "watchify": "^4.0.0"
   },
   "devDependencies": {
@@ -40,7 +40,7 @@
     "async": "^3.2.6",
     "chokidar": "3.6.0",
     "glob-parent": "6.0.2",
-    "underscore": "1.13.8",
+    "underscore": "1.13.9",
     "axios": "^1.7.9",
     "socket.io-parser": "^4.2.4",
     "xmlhttprequest-ssl": "^2.1.1",
