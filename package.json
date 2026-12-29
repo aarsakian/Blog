@@ -7,7 +7,6 @@
     "backbone-validation": "^0.11.5",
     "browserify": "^17.0.1",
     "gulp-cli": "^3.1.0",
-    "gulp-htmlmin": "^5.0.1",
     "gulp-sourcemaps": "^2.6.5",
     "gulp-useref": "^5.0.0",
     "jquery": "^4.0.0",
@@ -32,6 +31,7 @@
     "gulp-terser": "^2.1.0",
     "gulplog": "^2.2.0",
     "handlebars": "^4.7.8",
+    "html-minifier-terser": "^8.0.0",
     "jstify": "^0.14.0",
     "workbox-build": "^7.4.0"
   },
